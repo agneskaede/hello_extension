@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "hello extension",
+    "description": "My first Chrome extension",
+    "version": "1.0",
+    "icons": {
+        "48": "icon.png"
+    },
+    "action": {
+        "default_popup": "hello.html"
+    }
+}
